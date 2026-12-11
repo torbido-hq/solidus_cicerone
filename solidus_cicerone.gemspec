@@ -43,5 +43,5 @@ Gem::Specification.new do |spec|
 
   spec.add_development_dependency "rspec", "~> 3.13"
   spec.add_development_dependency "solidus_dev_support", [">= 2.11", "< 3"]
-  spec.add_development_dependency "webmock", "~> 3.24"
+  spec.add_development_dependency "webmock", "~> 4.4"
 end
